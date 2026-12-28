@@ -95,6 +95,14 @@ and other sources that do not assign Codeforces-style ratings.
 | Pending rating          | 11 | ███████████ |
 | Other                   | 5  | █████ |
 
+## Contest Results
+
+- **Ibero-American Olympiad in Informatics (OII) 2026**: Bronze medal.
+- **Bolivian Olympiad in Informatics (OBI) 2026**: 3rd place nationally, selected for the [IOI 2026 team](https://obi.org.bo/news/clasificados-ioi-2026/). Solutions: `Bolivian Competitions/Final Contest`
+- **National Informatics Camp 2026** (April 12–17, 2026): 4th of 8 in the Advanced group, 27 campers in total. [Blog post](https://santi3223.github.io/blogs/camp-obi-2026/) | Solutions: `Bolivian Competitions/Camp 2026`
+- **M(IT)² 2026**: 32nd of 121 teams, 500 points. Solutions: `MITIT/team`
+- **SanSi Cup 2026 · Api con Pastel** (parallel round, December 19, 2026): 5th of 14, 7 of 11 problems solved (A–F, H). [Scoreboard](https://sansicup.judge.juki.app/contests/T-w1v?tab=scoreboard) | Solutions: `Bolivian Competitions/SanSi Cup Api con Pastel 2026`
+
 ## Competitive Programming Profiles
 *Last updated: December 26, 2026*
 - Codeforces: [santi3223](https://codeforces.com/profile/santi3223) Total Submissions: 1719. 
