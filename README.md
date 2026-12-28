@@ -97,7 +97,7 @@ and other sources that do not assign Codeforces-style ratings.
 
 ## Contest Results
 
-- **Ibero-American Olympiad in Informatics (OII) 2026**: Bronze medal.
+- **Ibero-American Olympiad in Informatics (OII) 2026**: Bronze medal. [Official results](https://www.iberoinformatica.org/results/2026/Bolivia)
 - **Bolivian Olympiad in Informatics (OBI) 2026**: 3rd place nationally, selected for the [IOI 2026 team](https://obi.org.bo/news/clasificados-ioi-2026/). Solutions: `Bolivian Competitions/Final Contest`
 - **National Informatics Camp 2026** (April 12–17, 2026): 4th of 8 in the Advanced group, 27 campers in total. [Blog post](https://santi3223.github.io/blogs/camp-obi-2026/) | Solutions: `Bolivian Competitions/Camp 2026`
 - **M(IT)² 2026**: 32nd of 121 teams, 500 points. Solutions: `MITIT/team`
